@@ -23,13 +23,13 @@ from pathlib import Path
 USERNAME = os.environ.get("GITHUB_USERNAME", "karthik933-pixel")
 OUTPUT_PATH = Path(os.environ.get("OUTPUT_PATH", "assets/conway-contrib.svg"))
 
-# Adaptive warm terracotta & neutral palette (legible on both light & dark GitHub)
+# Adaptive Midnight Navy / Slate + Soft Coral & Peach palette
 LEVEL_COLORS = {
-    0: "rgba(168, 159, 145, 0.16)",
-    1: "#F2B89B",
-    2: "#E68A63",
-    3: "#D9653B",
-    4: "#B8421E",
+    0: "rgba(148, 163, 184, 0.16)",
+    1: "#FDBA74",
+    2: "#FCA5A5",
+    3: "#FB7185",
+    4: "#E15A64",
 }
 
 LEVEL_MAP = {
@@ -221,16 +221,15 @@ def render_svg(
             col.append(0)
         base_grid.append(col[:7])
 
-    # Compute 8 Conway generations
+    # Compute 4 subtle Conway generations (calmer, slower loop)
     generations = [base_grid]
     cur = base_grid
-    for _ in range(8):
+    for _ in range(4):
         cur = step_conway(cur)
         generations.append(cur)
 
-    # Build CSS keyframes per cell state signature (deduplicated so SVG stays compact)
-    # Timeline: 0%..25% = real contrib, 30%..85% = Conway evolution, 92%..100% = back to real
-    stops = [0, 25, 34, 42, 50, 58, 66, 74, 82, 90, 100]
+    # Timeline: 0%..55% = real contrib, 62%..88% = calm Conway drift, 94%..100% = back to real
+    stops = [0, 55, 64, 72, 80, 88, 100]
     state_classes: dict[tuple[int, ...], str] = {}
     css_rules: list[str] = []
 
@@ -250,7 +249,7 @@ def render_svg(
         kf_name = f"k{cls}"
         css_rules.append(
             f"@keyframes {kf_name} {{ {' '.join(frames)} }}\n"
-            f".{cls} {{ fill: {LEVEL_COLORS[seq[0]]}; animation: {kf_name} 14s ease-in-out infinite; }}"
+            f".{cls} {{ fill: {LEVEL_COLORS[seq[0]]}; animation: {kf_name} 22s ease-in-out infinite; }}"
         )
         return cls
 
@@ -274,14 +273,14 @@ def render_svg(
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none">
   <defs>
     <style>
-      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #D97757; }}
-      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #9E9589; }}
-      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8C8276; }}
+      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #FB7185; }}
+      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94A3B8; }}
+      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #64748B; }}
       {chr(10).join("      " + r for r in css_rules)}
     </style>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="rgba(168, 159, 145, 0.04)" stroke="rgba(168, 159, 145, 0.25)" stroke-width="1"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="rgba(15, 23, 42, 0.08)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
 
   <text x="{pad_x}" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
   <text x="{width - pad_x}" y="28" text-anchor="end" class="meta">{total:,} contributions · {curr_streak}d current · {longest_streak}d best</text>
