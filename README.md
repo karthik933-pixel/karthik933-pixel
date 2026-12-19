@@ -9,13 +9,13 @@
 <br />
 
 <a href="https://github.com/karthik933-pixel">
-  <img src="https://img.shields.io/badge/GitHub-karthik933--pixel-FB7185?style=for-the-badge&logo=github&logoColor=0F172A&labelColor=1E293B" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-karthik933--pixel-7BA69A?style=for-the-badge&logo=github&logoColor=11161D&labelColor=182029" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/karthik-mg-b2192a3b6">
-  <img src="https://img.shields.io/badge/LinkedIn-Karthik%20MG-FDBA74?style=for-the-badge&logo=linkedin&logoColor=0F172A&labelColor=1E293B" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Karthik%20MG-7EA1C4?style=for-the-badge&logo=linkedin&logoColor=11161D&labelColor=182029" alt="LinkedIn" />
 </a>
 <a href="https://leetcode.com/u/hIbxv7k6oG/">
-  <img src="https://img.shields.io/badge/LeetCode-hIbxv7k6oG-F4726B?style=for-the-badge&logo=leetcode&logoColor=0F172A&labelColor=1E293B" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-hIbxv7k6oG-8FA89F?style=for-the-badge&logo=leetcode&logoColor=11161D&labelColor=182029" alt="LeetCode" />
 </a>
 
 </div>
@@ -78,7 +78,7 @@
 
 <!-- GitHub Stats -->
 <img
-  src="https://github-readme-stats.vercel.app/api?username=karthik933-pixel&show_icons=true&hide_border=true&bg_color=00000000&title_color=FB7185&icon_color=FDBA74&text_color=94A3B8&ring_color=FB7185"
+  src="https://github-readme-stats.vercel.app/api?username=karthik933-pixel&show_icons=true&hide_border=true&bg_color=00000000&title_color=7BA69A&icon_color=7EA1C4&text_color=8E9DAA&ring_color=7BA69A"
   alt="GitHub Stats"
 />
 
@@ -86,7 +86,7 @@
 
 <!-- GitHub Streak -->
 <img
-  src="https://streak-stats.demolab.com/?user=karthik933-pixel&hide_border=true&background=00000000&ring=FB7185&fire=FDBA74&currStreakLabel=FB7185&sideLabels=94A3B8&currStreakNum=FB7185&sideNums=94A3B8&dates=64748B&stroke=94A3B844"
+  src="https://streak-stats.demolab.com/?user=karthik933-pixel&hide_border=true&background=00000000&ring=7BA69A&fire=7EA1C4&currStreakLabel=7BA69A&sideLabels=8E9DAA&currStreakNum=7BA69A&sideNums=8E9DAA&dates=64748B&stroke=8E9DAA44"
   alt="GitHub Streak"
 />
 

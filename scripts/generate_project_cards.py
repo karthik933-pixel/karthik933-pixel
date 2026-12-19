@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Midnight Navy + Soft Coral/Peach clickable SVG project cards."""
+"""Generate Soft Slate + Muted Sage & Steel Blue animated clickable SVG project cards."""
 
 from __future__ import annotations
 
@@ -10,32 +10,32 @@ OUT_DIR = Path("assets/projects")
 
 THEMES = {
     "dark": {
-        "bg": "#0F172A",
+        "bg": "#11161D",
         "bg_op": "0.72",
-        "border": "#334155",
-        "title": "#F1F5F9",
-        "desc": "#94A3B8",
-        "pill_bg": "#1E293B",
-        "pill_border": "#334155",
-        "pill_text": "#E2E8F0",
-        "accent": "#FB7185",
-        "accent2": "#FDBA74",
+        "border": "#2B3642",
+        "title": "#E6ECF2",
+        "desc": "#9AA6B2",
+        "pill_bg": "#182029",
+        "pill_border": "#2B3642",
+        "pill_text": "#D6DFE8",
+        "accent": "#7BA69A",
+        "accent2": "#7EA1C4",
         "muted": "#64748B",
-        "arrow": "#94A3B8",
+        "arrow": "#8E9DAA",
     },
     "light": {
-        "bg": "#F8FAFC",
+        "bg": "#F4F6F8",
         "bg_op": "0.86",
-        "border": "#CBD5E1",
-        "title": "#0F172A",
-        "desc": "#475569",
-        "pill_bg": "#F1F5F9",
-        "pill_border": "#CBD5E1",
-        "pill_text": "#1E293B",
-        "accent": "#E15A64",
-        "accent2": "#EA8C55",
-        "muted": "#64748B",
-        "arrow": "#64748B",
+        "border": "#CBD5E0",
+        "title": "#1F2933",
+        "desc": "#52606D",
+        "pill_bg": "#EAEFF3",
+        "pill_border": "#CBD5E0",
+        "pill_text": "#2B3642",
+        "accent": "#4F7E73",
+        "accent2": "#4C7399",
+        "muted": "#7B8794",
+        "arrow": "#5C6B7A",
     },
 }
 
@@ -83,51 +83,125 @@ PROJECTS = [
 ]
 
 
-def render_icon(kind: str, t: dict[str, str]) -> str:
+def render_icon_and_css(kind: str, t: dict[str, str]) -> tuple[str, str]:
     a, a2, m = t["accent"], t["accent2"], t["muted"]
-    if kind == "gauge":
-        return (
-            f'<rect x="0" y="0" width="38" height="38" rx="9" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-            f'<path d="M10 24 A10 10 0 0 1 28 24" stroke="{m}" stroke-width="2" stroke-linecap="round" fill="none"/>'
-            f'<path d="M10 24 A10 10 0 0 1 22 14.5" stroke="{a}" stroke-width="2" stroke-linecap="round" fill="none"/>'
-            f'<line x1="19" y1="24" x2="24" y2="17" stroke="{a2}" stroke-width="2" stroke-linecap="round"/>'
-            f'<circle cx="19" cy="24" r="2.2" fill="{a}"/>'
-        )
-    if kind == "wave":
-        return (
-            f'<rect x="0" y="0" width="38" height="38" rx="9" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-            f'<rect x="9" y="16" width="3" height="7" rx="1.5" fill="{m}"/>'
-            f'<rect x="14" y="11" width="3" height="17" rx="1.5" fill="{a}"/>'
-            f'<rect x="19" y="8" width="3" height="23" rx="1.5" fill="{a2}"/>'
-            f'<rect x="24" y="13" width="3" height="13" rx="1.5" fill="{a}"/>'
-            f'<rect x="29" y="17" width="3" height="5" rx="1.5" fill="{m}"/>'
-        )
-    if kind == "glider":
-        return (
-            f'<rect x="0" y="0" width="38" height="38" rx="9" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-            f'<rect x="16" y="8" width="6" height="6" rx="1.5" fill="{a}"/>'
-            f'<rect x="23" y="15" width="6" height="6" rx="1.5" fill="{a2}"/>'
-            f'<rect x="9" y="22" width="6" height="6" rx="1.5" fill="{m}"/>'
-            f'<rect x="16" y="22" width="6" height="6" rx="1.5" fill="{a}"/>'
-            f'<rect x="23" y="22" width="6" height="6" rx="1.5" fill="{a}"/>'
-        )
-    if kind == "spark":
-        return (
-            f'<rect x="0" y="0" width="38" height="38" rx="9" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-            f'<polyline points="8,26 15,20 21,23 29,12" stroke="{a}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
-            f'<circle cx="29" cy="12" r="2.6" fill="{a2}"/>'
-            f'<circle cx="15" cy="20" r="1.8" fill="{m}"/>'
-        )
-    # scatter
-    return (
-        f'<rect x="0" y="0" width="38" height="38" rx="9" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-        f'<line x1="9" y1="28" x2="29" y2="28" stroke="{m}" stroke-width="1.2" opacity="0.6"/>'
-        f'<line x1="9" y1="10" x2="9" y2="28" stroke="{m}" stroke-width="1.2" opacity="0.6"/>'
-        f'<circle cx="14" cy="22" r="2.5" fill="{m}"/>'
-        f'<circle cx="19" cy="17" r="3" fill="{a}"/>'
-        f'<circle cx="25" cy="13" r="2.8" fill="{a2}"/>'
-        f'<circle cx="24" cy="21" r="2" fill="{a}" opacity="0.7"/>'
+    bg_box = (
+        f'<rect x="0" y="0" width="38" height="38" rx="9" '
+        f'fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
     )
+
+    if kind == "gauge":
+        css = """
+      @keyframes sweepNeedle {
+        0%, 100% { transform: rotate(-42deg); }
+        45% { transform: rotate(38deg); }
+        72% { transform: rotate(10deg); }
+      }
+      @keyframes pivotGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .needle { transform-origin: 19px 24px; animation: sweepNeedle 3.6s ease-in-out infinite; }
+      .pivot { animation: pivotGlow 2.4s ease-in-out infinite; }"""
+        svg = (
+            bg_box
+            + f'<path d="M10 24 A10 10 0 0 1 28 24" stroke="{m}" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"/>'
+            + f'<path d="M10 24 A10 10 0 0 1 24.5 15.6" stroke="{a}" stroke-width="2" stroke-linecap="round" fill="none"/>'
+            + f'<line x1="19" y1="24" x2="19" y2="14.5" stroke="{a2}" stroke-width="2" stroke-linecap="round" class="needle"/>'
+            + f'<circle cx="19" cy="24" r="2.4" fill="{a}" class="pivot"/>'
+        )
+        return svg, css
+
+    if kind == "wave":
+        css = """
+      @keyframes barBreathe {
+        0%, 100% { transform: scaleY(0.45); }
+        50% { transform: scaleY(1); }
+      }
+      .b1 { transform-origin: 10.5px 19.5px; animation: barBreathe 1.6s ease-in-out infinite 0.0s; }
+      .b2 { transform-origin: 15.5px 19.5px; animation: barBreathe 1.3s ease-in-out infinite 0.25s; }
+      .b3 { transform-origin: 20.5px 19.5px; animation: barBreathe 1.5s ease-in-out infinite 0.45s; }
+      .b4 { transform-origin: 25.5px 19.5px; animation: barBreathe 1.2s ease-in-out infinite 0.15s; }
+      .b5 { transform-origin: 30.5px 19.5px; animation: barBreathe 1.7s ease-in-out infinite 0.35s; }"""
+        svg = (
+            bg_box
+            + f'<rect x="9" y="13" width="3" height="13" rx="1.5" fill="{m}" class="b1"/>'
+            + f'<rect x="14" y="10" width="3" height="19" rx="1.5" fill="{a}" class="b2"/>'
+            + f'<rect x="19" y="8" width="3" height="23" rx="1.5" fill="{a2}" class="b3"/>'
+            + f'<rect x="24" y="11" width="3" height="17" rx="1.5" fill="{a}" class="b4"/>'
+            + f'<rect x="29" y="14" width="3" height="11" rx="1.5" fill="{m}" class="b5"/>'
+        )
+        return svg, css
+
+    if kind == "glider":
+        css = """
+      @keyframes lifeA { 0%, 45% { opacity: 0.95; } 55%, 95% { opacity: 0.18; } 100% { opacity: 0.95; } }
+      @keyframes lifeB { 0%, 45% { opacity: 0.18; } 55%, 95% { opacity: 0.95; } 100% { opacity: 0.18; } }
+      @keyframes lifeC { 0%, 25% { opacity: 0.9; } 50% { opacity: 0.25; } 75% { opacity: 0.9; } 100% { opacity: 0.9; } }
+      .ga { animation: lifeA 2.8s ease-in-out infinite; }
+      .gb { animation: lifeB 2.8s ease-in-out infinite; }
+      .gc { animation: lifeC 3.2s ease-in-out infinite; }"""
+        svg = (
+            bg_box
+            + f'<rect x="9" y="8" width="6" height="6" rx="1.5" fill="{a2}" class="gb"/>'
+            + f'<rect x="16" y="8" width="6" height="6" rx="1.5" fill="{a}" class="ga"/>'
+            + f'<rect x="23" y="8" width="6" height="6" rx="1.5" fill="{a2}" class="gb"/>'
+            + f'<rect x="9" y="15" width="6" height="6" rx="1.5" fill="{m}" class="gb"/>'
+            + f'<rect x="16" y="15" width="6" height="6" rx="1.5" fill="{a}" class="gc"/>'
+            + f'<rect x="23" y="15" width="6" height="6" rx="1.5" fill="{a2}" class="ga"/>'
+            + f'<rect x="9" y="22" width="6" height="6" rx="1.5" fill="{a}" class="ga"/>'
+            + f'<rect x="16" y="22" width="6" height="6" rx="1.5" fill="{a}" class="gc"/>'
+            + f'<rect x="23" y="22" width="6" height="6" rx="1.5" fill="{a}" class="ga"/>'
+        )
+        return svg, css
+
+    if kind == "spark":
+        css = """
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 38; }
+        55%, 85% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 38; }
+      }
+      @keyframes tipPulse {
+        0%, 40% { opacity: 0.15; r: 2; }
+        65%, 85% { opacity: 1; r: 3.1; }
+        100% { opacity: 0.15; r: 2; }
+      }
+      .sparkline { stroke-dasharray: 38; animation: drawLine 3.8s ease-in-out infinite; }
+      .sparktip { animation: tipPulse 3.8s ease-in-out infinite; }"""
+        svg = (
+            bg_box
+            + f'<polyline points="8,26 15,20 21,23 29,12" stroke="{m}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.28"/>'
+            + f'<polyline points="8,26 15,20 21,23 29,12" stroke="{a}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none" class="sparkline"/>'
+            + f'<circle cx="29" cy="12" r="2.8" fill="{a2}" class="sparktip"/>'
+        )
+        return svg, css
+
+    # scatter / radar ping
+    css = """
+      @keyframes pingRing {
+        0% { r: 2.5; opacity: 0.85; }
+        100% { r: 11; opacity: 0; }
+      }
+      @keyframes dotSoft {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .ring { animation: pingRing 3.2s ease-out infinite; }
+      .d1 { animation: dotSoft 2.6s ease-in-out infinite 0.0s; }
+      .d2 { animation: dotSoft 2.6s ease-in-out infinite 0.7s; }
+      .d3 { animation: dotSoft 2.6s ease-in-out infinite 1.3s; }"""
+    svg = (
+        bg_box
+        + f'<line x1="9" y1="28" x2="29" y2="28" stroke="{m}" stroke-width="1.2" opacity="0.55"/>'
+        + f'<line x1="9" y1="10" x2="9" y2="28" stroke="{m}" stroke-width="1.2" opacity="0.55"/>'
+        + f'<circle cx="21" cy="17" r="2.5" stroke="{a}" stroke-width="1.2" fill="none" class="ring"/>'
+        + f'<circle cx="14" cy="22" r="2.4" fill="{m}" class="d1"/>'
+        + f'<circle cx="21" cy="17" r="2.8" fill="{a}" class="d2"/>'
+        + f'<circle cx="25" cy="12" r="2.4" fill="{a2}" class="d3"/>'
+        + f'<circle cx="24" cy="23" r="1.9" fill="{a}" class="d1"/>'
+    )
+    return svg, css
 
 
 def render_card(proj: dict, mode: str) -> str:
@@ -135,6 +209,8 @@ def render_card(proj: dict, mode: str) -> str:
     w, h = 418, 152
     title = proj["title"]
     font_size = 14.5 if len(title) > 22 else 17
+
+    icon_svg, icon_css = render_icon_and_css(proj["icon"], t)
 
     tag_parts = []
     tx = 22
@@ -156,14 +232,15 @@ def render_card(proj: dict, mode: str) -> str:
       .desc {{ font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: {t["desc"]}; }}
       .tag {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: {t["pill_text"]}; }}
       .arrow {{ font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: {t["arrow"]}; }}
+      {icon_css}
     </style>
   </defs>
 
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="12" fill="{t["bg"]}" fill-opacity="{t["bg_op"]}" stroke="{t["border"]}" stroke-width="1.1"/>
-  <rect x="22" y="0" width="44" height="2.5" rx="1.25" fill="{t["accent"]}" opacity="0.85"/>
+  <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="{t["accent"]}" opacity="0.85"/>
 
   <g transform="translate(22, 20)">
-    {render_icon(proj["icon"], t)}
+    {icon_svg}
   </g>
 
   <text x="72" y="44" class="title">{html.escape(title)}</text>
@@ -183,7 +260,7 @@ def main() -> None:
         for mode in ("dark", "light"):
             path = OUT_DIR / f"{proj['slug']}-{mode}.svg"
             path.write_text(render_card(proj, mode), encoding="utf-8")
-    print(f"Generated {len(PROJECTS) * 2} project card SVGs in {OUT_DIR}")
+    print(f"Generated {len(PROJECTS) * 2} animated project card SVGs in {OUT_DIR}")
 
 
 if __name__ == "__main__":
