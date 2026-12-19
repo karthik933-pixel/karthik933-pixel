@@ -1,37 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="152" viewBox="0 0 418 152" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="162" viewBox="0 0 418 162" fill="none">
   <defs>
+    <linearGradient id="grad-syslens-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-syslens-light">
+      <rect x="1" y="1" width="416" height="160" rx="12"/>
+    </clipPath>
     <style>
-      .title { font: 700 17px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1C1415; }
+      .card-enter {
+        opacity: 0;
+        animation: fadeSlide 0.75s ease-out 0.00s forwards;
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes topSweep {
+        0% { transform: translateX(-110px); }
+        100% { transform: translateX(438px); }
+      }
+      .sweep { animation: topSweep 3.8s linear infinite 0.00s; }
+      .title { font: 700 17.5px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1C1415; }
       .desc { font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4B3E40; }
       .tag { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #2E2224; }
-      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #991B1B; }
+      .arrow { font: 600 16px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #991B1B; }
       
       @keyframes sweepNeedle {
-        0%, 100% { transform: rotate(-42deg); }
-        45% { transform: rotate(38deg); }
-        72% { transform: rotate(10deg); }
+        0%, 100% { transform: rotate(-68deg); }
+        42% { transform: rotate(62deg); }
+        72% { transform: rotate(18deg); }
       }
-      @keyframes pivotGlow {
+      @keyframes arcPulse {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.45; }
+        50% { opacity: 0.4; }
       }
-      .needle { transform-origin: 19px 24px; animation: sweepNeedle 3.6s ease-in-out infinite; }
-      .pivot { animation: pivotGlow 2.4s ease-in-out infinite; }
+      .needle { transform-origin: 26px 34px; animation: sweepNeedle 2.4s ease-in-out infinite; }
+      .arc-live { animation: arcPulse 1.8s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="416" height="150" rx="12" fill="#FAF7F7" fill-opacity="1" stroke="#991B1B" stroke-width="1.5"/>
-  <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="#991B1B" opacity="0.85"/>
+  <g class="card-enter">
+    <rect x="1" y="1" width="416" height="160" rx="12" fill="#FAF7F7" stroke="#991B1B" stroke-width="1.5"/>
 
-  <g transform="translate(22, 20)">
-    <rect x="0" y="0" width="38" height="38" rx="9" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><path d="M10 24 A10 10 0 0 1 28 24" stroke="#6E5D60" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"/><path d="M10 24 A10 10 0 0 1 24.5 15.6" stroke="#991B1B" stroke-width="2" stroke-linecap="round" fill="none"/><line x1="19" y1="24" x2="19" y2="14.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round" class="needle"/><circle cx="19" cy="24" r="2.4" fill="#991B1B" class="pivot"/>
+    <g clip-path="url(#clip-syslens-light)">
+      <rect x="0" y="0" width="110" height="3" fill="url(#grad-syslens-light)" class="sweep"/>
+    </g>
+
+    <g transform="translate(22, 20)">
+      <rect x="0" y="0" width="52" height="52" rx="11" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1.2"/><path d="M11 34 A15 15 0 0 1 41 34" stroke="#8A6D70" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.45"/><path d="M11 34 A15 15 0 0 1 36 22" stroke="#DC2626" stroke-width="3" stroke-linecap="round" fill="none" class="arc-live"/><line x1="26" y1="34" x2="26" y2="17" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round" class="needle"/><circle cx="26" cy="34" r="3.4" fill="#DC2626"/>
+    </g>
+
+    <text x="86" y="42" class="title">SysLens</text>
+    <text x="394" y="38" class="arrow" text-anchor="end">↗</text>
+
+    <text x="86" y="64" class="desc">Lightweight system inspection and</text>
+    <text x="86" y="82" class="desc">diagnostics utility built in Rust.</text>
+
+    <rect x="22" y="120" width="58" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1.1"/><circle cx="34" cy="132" r="3.2" fill="#DC2626"/><text x="43" y="136" class="tag">Rust</text>
   </g>
-
-  <text x="72" y="44" class="title">SysLens</text>
-  <text x="390" y="38" class="arrow" text-anchor="end">↗</text>
-
-  <text x="22" y="76" class="desc">Lightweight system inspection and</text>
-  <text x="22" y="94" class="desc">diagnostics utility built in Rust.</text>
-
-  <rect x="22" y="109" width="58" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#991B1B"/><text x="43" y="125" class="tag">Rust</text>
 </svg>

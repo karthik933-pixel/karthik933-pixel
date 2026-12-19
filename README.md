@@ -78,26 +78,28 @@
 
 <!-- GitHub Stats -->
 <img
-  src="https://github-readme-stats.vercel.app/api?username=karthik933-pixel&show_icons=true&hide_border=false&border_radius=12&bg_color=0A0708&border_color=7F1D1D&title_color=DC2626&icon_color=B91C1C&text_color=C4BABA&ring_color=DC2626"
+  src="https://github-readme-stats.vercel.app/api?username=karthik933-pixel&show_icons=true&hide_border=false&border_radius=12&bg_color=0A0708&border_color=7F1D1D&title_color=EF4444&icon_color=DC2626&text_color=C8BFC1&ring_color=EF4444&card_width=520"
   alt="GitHub Stats"
+  width="520"
 />
 
-<br />
+<br /><br />
 
 <!-- GitHub Streak -->
 <img
-  src="https://streak-stats.demolab.com/?user=karthik933-pixel&hide_border=false&border_radius=12&background=0A0708&border=7F1D1D&ring=DC2626&fire=B91C1C&currStreakLabel=DC2626&sideLabels=C4BABA&currStreakNum=DC2626&sideNums=F5F0F0&dates=8A7376&stroke=7F1D1D"
+  src="https://streak-stats.demolab.com/?user=karthik933-pixel&hide_border=false&border_radius=12&card_width=520&background=0A0708&border=7F1D1D&ring=EF4444&fire=DC2626&currStreakLabel=EF4444&sideLabels=C8BFC1&currStreakNum=EF4444&sideNums=F5F0F0&dates=8A7376&stroke=7F1D1D"
   alt="GitHub Streak"
+  width="520"
 />
 
-<br />
+<br /><br />
 
 <!-- Custom Blood-Red LeetCode Stats (auto-updated via GitHub Actions) -->
 <a href="https://leetcode.com/u/hIbxv7k6oG/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/leetcode-light.svg" />
-    <img src="assets/leetcode-dark.svg" alt="LeetCode Stats" />
+    <img src="assets/leetcode-dark.svg" alt="LeetCode Stats" width="520" />
   </picture>
 </a>
 

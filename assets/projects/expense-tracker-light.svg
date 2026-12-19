@@ -1,38 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="152" viewBox="0 0 418 152" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="162" viewBox="0 0 418 162" fill="none">
   <defs>
+    <linearGradient id="grad-expense-tracker-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-expense-tracker-light">
+      <rect x="1" y="1" width="416" height="160" rx="12"/>
+    </clipPath>
     <style>
-      .title { font: 700 17px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1C1415; }
+      .card-enter {
+        opacity: 0;
+        animation: fadeSlide 0.75s ease-out 0.36s forwards;
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes topSweep {
+        0% { transform: translateX(-110px); }
+        100% { transform: translateX(438px); }
+      }
+      .sweep { animation: topSweep 3.8s linear infinite 0.36s; }
+      .title { font: 700 17.5px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1C1415; }
       .desc { font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4B3E40; }
       .tag { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #2E2224; }
-      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #991B1B; }
+      .arrow { font: 600 16px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #991B1B; }
       
       @keyframes drawLine {
-        0% { stroke-dashoffset: 38; }
-        55%, 85% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: 38; }
+        0% { stroke-dashoffset: 62; }
+        50%, 82% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 62; }
       }
       @keyframes tipPulse {
-        0%, 40% { opacity: 0.15; r: 2; }
-        65%, 85% { opacity: 1; r: 3.1; }
-        100% { opacity: 0.15; r: 2; }
+        0%, 35% { opacity: 0.1; r: 2.5; }
+        60%, 85% { opacity: 1; r: 4.2; }
+        100% { opacity: 0.1; r: 2.5; }
       }
-      .sparkline { stroke-dasharray: 38; animation: drawLine 3.8s ease-in-out infinite; }
-      .sparktip { animation: tipPulse 3.8s ease-in-out infinite; }
+      .sparkline { stroke-dasharray: 62; animation: drawLine 2.6s ease-in-out infinite; }
+      .sparktip { animation: tipPulse 2.6s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="416" height="150" rx="12" fill="#FAF7F7" fill-opacity="1" stroke="#991B1B" stroke-width="1.5"/>
-  <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="#991B1B" opacity="0.85"/>
+  <g class="card-enter">
+    <rect x="1" y="1" width="416" height="160" rx="12" fill="#FAF7F7" stroke="#991B1B" stroke-width="1.5"/>
 
-  <g transform="translate(22, 20)">
-    <rect x="0" y="0" width="38" height="38" rx="9" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><polyline points="8,26 15,20 21,23 29,12" stroke="#6E5D60" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.28"/><polyline points="8,26 15,20 21,23 29,12" stroke="#991B1B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none" class="sparkline"/><circle cx="29" cy="12" r="2.8" fill="#DC2626" class="sparktip"/>
+    <g clip-path="url(#clip-expense-tracker-light)">
+      <rect x="0" y="0" width="110" height="3" fill="url(#grad-expense-tracker-light)" class="sweep"/>
+    </g>
+
+    <g transform="translate(22, 20)">
+      <rect x="0" y="0" width="52" height="52" rx="11" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1.2"/><polyline points="9,37 19,27 28,32 42,14" stroke="#8A6D70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.35"/><polyline points="9,37 19,27 28,32 42,14" stroke="#DC2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" class="sparkline"/><circle cx="42" cy="14" r="3.6" fill="#DC2626" class="sparktip"/>
+    </g>
+
+    <text x="86" y="42" class="title">Expense-tracker</text>
+    <text x="394" y="38" class="arrow" text-anchor="end">↗</text>
+
+    <text x="86" y="64" class="desc">AI-powered personalized expense</text>
+    <text x="86" y="82" class="desc">tracker for spending insights.</text>
+
+    <rect x="22" y="120" width="58" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1.1"/><circle cx="34" cy="132" r="3.2" fill="#DC2626"/><text x="43" y="136" class="tag">HTML</text><rect x="88" y="120" width="58" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1.1"/><circle cx="100" cy="132" r="3.2" fill="#B91C1C"/><text x="109" y="136" class="tag">AI</text>
   </g>
-
-  <text x="72" y="44" class="title">Expense-tracker</text>
-  <text x="390" y="38" class="arrow" text-anchor="end">↗</text>
-
-  <text x="22" y="76" class="desc">AI-powered personalized expense</text>
-  <text x="22" y="94" class="desc">tracker for spending insights.</text>
-
-  <rect x="22" y="109" width="58" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#991B1B"/><text x="43" y="125" class="tag">HTML</text><rect x="88" y="109" width="56" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><circle cx="100" cy="121" r="3" fill="#DC2626"/><text x="109" y="125" class="tag">AI</text>
 </svg>

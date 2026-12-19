@@ -23,13 +23,13 @@ from pathlib import Path
 USERNAME = os.environ.get("GITHUB_USERNAME", "karthik933-pixel")
 OUTPUT_PATH = Path(os.environ.get("OUTPUT_PATH", "assets/conway-contrib.svg"))
 
-# Adaptive Blood Red palette (crimson/oxblood, zero pink)
+# Adaptive Blood Red palette peaking at vivid scarlet (#EF4444)
 LEVEL_COLORS = {
     0: "rgba(140, 120, 122, 0.16)",
-    1: "#C54B4B",
+    1: "#7F1D1D",
     2: "#B91C1C",
-    3: "#991B1B",
-    4: "#701111",
+    3: "#DC2626",
+    4: "#EF4444",
 }
 
 LEVEL_MAP = {
@@ -228,8 +228,8 @@ def render_svg(
         cur = step_conway(cur)
         generations.append(cur)
 
-    # Timeline: 0%..30% = real contrib, 38%..86% = Conway evolution, 93%..100% = back to real
-    stops = [0, 30, 40, 49, 58, 67, 76, 86, 100]
+    # Timeline: 0%..18% = real contrib, 26%..86% = lively Conway evolution, 94%..100% = back to real
+    stops = [0, 18, 28, 39, 50, 62, 74, 86, 100]
     state_classes: dict[tuple[int, ...], str] = {}
     css_rules: list[str] = []
 
@@ -249,7 +249,7 @@ def render_svg(
         kf_name = f"k{cls}"
         css_rules.append(
             f"@keyframes {kf_name} {{ {' '.join(frames)} }}\n"
-            f".{cls} {{ fill: {LEVEL_COLORS[seq[0]]}; animation: {kf_name} 14s ease-in-out infinite; }}"
+            f".{cls} {{ fill: {LEVEL_COLORS[seq[0]]}; animation: {kf_name} 12s ease-in-out infinite; }}"
         )
         return cls
 
@@ -272,15 +272,41 @@ def render_svg(
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none">
   <defs>
+    <linearGradient id="conwaySweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#7F1D1D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="conwayClip">
+      <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12"/>
+    </clipPath>
     <style>
-      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #DC2626; }}
-      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #A19093; }}
-      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7F6D70; }}
+      .card-enter {{
+        opacity: 0;
+        animation: fadeSlide 0.85s ease-out 0.25s forwards;
+      }}
+      @keyframes fadeSlide {{
+        from {{ opacity: 0; transform: translateY(8px); }}
+        to {{ opacity: 1; transform: translateY(0); }}
+      }}
+      @keyframes topSweep {{
+        0% {{ transform: translateX(-180px); }}
+        100% {{ transform: translateX({width + 20}px); }}
+      }}
+      .sweep {{ animation: topSweep 4.8s linear infinite; }}
+      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #EF4444; }}
+      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #B39EA1; }}
+      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8A7376; }}
       {chr(10).join("      " + r for r in css_rules)}
     </style>
   </defs>
 
+  <g class="card-enter">
   <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="#0A0708" stroke="#7F1D1D" stroke-width="1.5"/>
+
+  <g clip-path="url(#conwayClip)">
+    <rect x="0" y="0" width="180" height="3" fill="url(#conwaySweepGrad)" class="sweep"/>
+  </g>
 
   <text x="{pad_x}" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
   <text x="{width - pad_x}" y="28" text-anchor="end" class="meta">{total:,} contributions · {curr_streak}d current · {longest_streak}d best</text>
@@ -299,6 +325,7 @@ def render_svg(
     <rect x="66" y="0" width="9" height="9" rx="2" fill="{LEVEL_COLORS[3]}"/>
     <rect x="78" y="0" width="9" height="9" rx="2" fill="{LEVEL_COLORS[4]}"/>
     <text x="93" y="8" class="legend">More</text>
+  </g>
   </g>
 </svg>
 """
