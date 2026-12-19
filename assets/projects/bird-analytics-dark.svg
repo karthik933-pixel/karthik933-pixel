@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="418" height="152" viewBox="0 0 418 152" fill="none">
   <defs>
     <style>
-      .title { font: 700 17px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E6ECF2; }
-      .desc { font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9AA6B2; }
-      .tag { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #D6DFE8; }
-      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8E9DAA; }
+      .title { font: 700 17px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F3EFEF; }
+      .desc { font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #B8B0B2; }
+      .tag { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #E5DCDC; }
+      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #A19093; }
       
       @keyframes pingRing {
         0% { r: 2.5; opacity: 0.85; }
@@ -21,11 +21,11 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="416" height="150" rx="12" fill="#11161D" fill-opacity="0.72" stroke="#2B3642" stroke-width="1.1"/>
-  <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="#7BA69A" opacity="0.85"/>
+  <rect x="1" y="1" width="416" height="150" rx="12" fill="#120D0E" fill-opacity="0.78" stroke="#3B1D20" stroke-width="1.1"/>
+  <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="#DC2626" opacity="0.85"/>
 
   <g transform="translate(22, 20)">
-    <rect x="0" y="0" width="38" height="38" rx="9" fill="#182029" stroke="#2B3642" stroke-width="1"/><line x1="9" y1="28" x2="29" y2="28" stroke="#64748B" stroke-width="1.2" opacity="0.55"/><line x1="9" y1="10" x2="9" y2="28" stroke="#64748B" stroke-width="1.2" opacity="0.55"/><circle cx="21" cy="17" r="2.5" stroke="#7BA69A" stroke-width="1.2" fill="none" class="ring"/><circle cx="14" cy="22" r="2.4" fill="#64748B" class="d1"/><circle cx="21" cy="17" r="2.8" fill="#7BA69A" class="d2"/><circle cx="25" cy="12" r="2.4" fill="#7EA1C4" class="d3"/><circle cx="24" cy="23" r="1.9" fill="#7BA69A" class="d1"/>
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/><line x1="9" y1="28" x2="29" y2="28" stroke="#7F6D70" stroke-width="1.2" opacity="0.55"/><line x1="9" y1="10" x2="9" y2="28" stroke="#7F6D70" stroke-width="1.2" opacity="0.55"/><circle cx="21" cy="17" r="2.5" stroke="#DC2626" stroke-width="1.2" fill="none" class="ring"/><circle cx="14" cy="22" r="2.4" fill="#7F6D70" class="d1"/><circle cx="21" cy="17" r="2.8" fill="#DC2626" class="d2"/><circle cx="25" cy="12" r="2.4" fill="#991B1B" class="d3"/><circle cx="24" cy="23" r="1.9" fill="#DC2626" class="d1"/>
   </g>
 
   <text x="72" y="44" class="title">BirdAnalyticsProject</text>
@@ -34,5 +34,5 @@
   <text x="22" y="76" class="desc">Data analysis and visualization</text>
   <text x="22" y="94" class="desc">project for avian datasets.</text>
 
-  <rect x="22" y="109" width="98" height="24" rx="12" fill="#182029" stroke="#2B3642" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#7BA69A"/><text x="43" y="125" class="tag">Analytics</text>
+  <rect x="22" y="109" width="98" height="24" rx="12" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#DC2626"/><text x="43" y="125" class="tag">Analytics</text>
 </svg>

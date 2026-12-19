@@ -1,85 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="795" height="183" viewBox="0 0 795 183" fill="none">
   <defs>
     <style>
-      .title { font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #7BA69A; }
-      .meta { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8E9DAA; }
-      .legend { font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #64748B; }
-            @keyframes kc0 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: #658EAB; } 86% { fill: #4C7399; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c0 { fill: rgba(148, 163, 184, 0.15); animation: kc0 14s ease-in-out infinite; }
-      @keyframes kc1 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: #7BA69A; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c1 { fill: rgba(148, 163, 184, 0.15); animation: kc1 14s ease-in-out infinite; }
-      @keyframes kc2 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: #658EAB; } 76% { fill: #4C7399; } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c2 { fill: rgba(148, 163, 184, 0.15); animation: kc2 14s ease-in-out infinite; }
-      .c3 { fill: rgba(148, 163, 184, 0.15); }
-      @keyframes kc4 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c4 { fill: rgba(148, 163, 184, 0.15); animation: kc4 14s ease-in-out infinite; }
-      @keyframes kc5 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c5 { fill: rgba(148, 163, 184, 0.15); animation: kc5 14s ease-in-out infinite; }
-      @keyframes kc6 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: #658EAB; } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: #7BA69A; } 86% { fill: #658EAB; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c6 { fill: rgba(148, 163, 184, 0.15); animation: kc6 14s ease-in-out infinite; }
-      @keyframes kc7 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c7 { fill: rgba(148, 163, 184, 0.15); animation: kc7 14s ease-in-out infinite; }
-      @keyframes kc8 { 0%, 30% { fill: #B7CEC7; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #B7CEC7; } }
-.c8 { fill: #B7CEC7; animation: kc8 14s ease-in-out infinite; }
-      @keyframes kc9 { 0%, 30% { fill: #4C7399; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #4C7399; } }
-.c9 { fill: #4C7399; animation: kc9 14s ease-in-out infinite; }
-      @keyframes kc10 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: #658EAB; } 67% { fill: #4C7399; } 76% { fill: #4C7399; } 86% { fill: #4C7399; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c10 { fill: rgba(148, 163, 184, 0.15); animation: kc10 14s ease-in-out infinite; }
-      @keyframes kc11 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: #4C7399; } 67% { fill: #4C7399; } 76% { fill: #4C7399; } 86% { fill: #4C7399; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c11 { fill: rgba(148, 163, 184, 0.15); animation: kc11 14s ease-in-out infinite; }
-      @keyframes kc12 { 0%, 30% { fill: #B7CEC7; } 40% { fill: #7BA69A; } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #B7CEC7; } }
-.c12 { fill: #B7CEC7; animation: kc12 14s ease-in-out infinite; }
-      @keyframes kc13 { 0%, 30% { fill: #B7CEC7; } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: #4C7399; } 67% { fill: #4C7399; } 76% { fill: #4C7399; } 86% { fill: #4C7399; } 100% { fill: #B7CEC7; } }
-.c13 { fill: #B7CEC7; animation: kc13 14s ease-in-out infinite; }
-      @keyframes kc14 { 0%, 30% { fill: #7BA69A; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #7BA69A; } }
-.c14 { fill: #7BA69A; animation: kc14 14s ease-in-out infinite; }
-      @keyframes kc15 { 0%, 30% { fill: #7BA69A; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: #7BA69A; } 86% { fill: #658EAB; } 100% { fill: #7BA69A; } }
-.c15 { fill: #7BA69A; animation: kc15 14s ease-in-out infinite; }
-      @keyframes kc16 { 0%, 30% { fill: #658EAB; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #658EAB; } }
-.c16 { fill: #658EAB; animation: kc16 14s ease-in-out infinite; }
-      @keyframes kc17 { 0%, 30% { fill: #B7CEC7; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #B7CEC7; } }
-.c17 { fill: #B7CEC7; animation: kc17 14s ease-in-out infinite; }
-      @keyframes kc18 { 0%, 30% { fill: #B7CEC7; } 40% { fill: #7BA69A; } 49% { fill: #658EAB; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: #658EAB; } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #B7CEC7; } }
-.c18 { fill: #B7CEC7; animation: kc18 14s ease-in-out infinite; }
-      @keyframes kc19 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: #658EAB; } 67% { fill: #4C7399; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: #7BA69A; } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c19 { fill: rgba(148, 163, 184, 0.15); animation: kc19 14s ease-in-out infinite; }
-      @keyframes kc20 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: #658EAB; } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c20 { fill: rgba(148, 163, 184, 0.15); animation: kc20 14s ease-in-out infinite; }
-      @keyframes kc21 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c21 { fill: rgba(148, 163, 184, 0.15); animation: kc21 14s ease-in-out infinite; }
-      @keyframes kc22 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: #658EAB; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c22 { fill: rgba(148, 163, 184, 0.15); animation: kc22 14s ease-in-out infinite; }
-      @keyframes kc23 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: #7BA69A; } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c23 { fill: rgba(148, 163, 184, 0.15); animation: kc23 14s ease-in-out infinite; }
-      @keyframes kc24 { 0%, 30% { fill: #658EAB; } 40% { fill: #4C7399; } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #658EAB; } }
-.c24 { fill: #658EAB; animation: kc24 14s ease-in-out infinite; }
-      @keyframes kc25 { 0%, 30% { fill: #658EAB; } 40% { fill: #4C7399; } 49% { fill: #4C7399; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #658EAB; } }
-.c25 { fill: #658EAB; animation: kc25 14s ease-in-out infinite; }
-      @keyframes kc26 { 0%, 30% { fill: #4C7399; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #4C7399; } }
-.c26 { fill: #4C7399; animation: kc26 14s ease-in-out infinite; }
-      @keyframes kc27 { 0%, 30% { fill: #4C7399; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: #658EAB; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #4C7399; } }
-.c27 { fill: #4C7399; animation: kc27 14s ease-in-out infinite; }
-      @keyframes kc28 { 0%, 30% { fill: #7BA69A; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: #7BA69A; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #7BA69A; } }
-.c28 { fill: #7BA69A; animation: kc28 14s ease-in-out infinite; }
-      @keyframes kc29 { 0%, 30% { fill: #4C7399; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: #658EAB; } 67% { fill: #4C7399; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #4C7399; } }
-.c29 { fill: #4C7399; animation: kc29 14s ease-in-out infinite; }
-      @keyframes kc30 { 0%, 30% { fill: rgba(148, 163, 184, 0.15); } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: #7BA69A; } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: rgba(148, 163, 184, 0.15); } }
-.c30 { fill: rgba(148, 163, 184, 0.15); animation: kc30 14s ease-in-out infinite; }
-      @keyframes kc31 { 0%, 30% { fill: #658EAB; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: #7BA69A; } 100% { fill: #658EAB; } }
-.c31 { fill: #658EAB; animation: kc31 14s ease-in-out infinite; }
-      @keyframes kc32 { 0%, 30% { fill: #7BA69A; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: #658EAB; } 67% { fill: #4C7399; } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #7BA69A; } }
-.c32 { fill: #7BA69A; animation: kc32 14s ease-in-out infinite; }
-      @keyframes kc33 { 0%, 30% { fill: #7BA69A; } 40% { fill: #658EAB; } 49% { fill: rgba(148, 163, 184, 0.15); } 58% { fill: #7BA69A; } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: rgba(148, 163, 184, 0.15); } 86% { fill: rgba(148, 163, 184, 0.15); } 100% { fill: #7BA69A; } }
-.c33 { fill: #7BA69A; animation: kc33 14s ease-in-out infinite; }
-      @keyframes kc34 { 0%, 30% { fill: #7BA69A; } 40% { fill: rgba(148, 163, 184, 0.15); } 49% { fill: #7BA69A; } 58% { fill: rgba(148, 163, 184, 0.15); } 67% { fill: rgba(148, 163, 184, 0.15); } 76% { fill: #7BA69A; } 86% { fill: #658EAB; } 100% { fill: #7BA69A; } }
-.c34 { fill: #7BA69A; animation: kc34 14s ease-in-out infinite; }
+      .title { font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #DC2626; }
+      .meta { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #A19093; }
+      .legend { font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7F6D70; }
+            @keyframes kc0 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: #991B1B; } 86% { fill: #701111; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c0 { fill: rgba(140, 120, 122, 0.16); animation: kc0 14s ease-in-out infinite; }
+      @keyframes kc1 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: #B91C1C; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c1 { fill: rgba(140, 120, 122, 0.16); animation: kc1 14s ease-in-out infinite; }
+      @keyframes kc2 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: #991B1B; } 76% { fill: #701111; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c2 { fill: rgba(140, 120, 122, 0.16); animation: kc2 14s ease-in-out infinite; }
+      .c3 { fill: rgba(140, 120, 122, 0.16); }
+      @keyframes kc4 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c4 { fill: rgba(140, 120, 122, 0.16); animation: kc4 14s ease-in-out infinite; }
+      @keyframes kc5 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c5 { fill: rgba(140, 120, 122, 0.16); animation: kc5 14s ease-in-out infinite; }
+      @keyframes kc6 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: #991B1B; } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: #B91C1C; } 86% { fill: #991B1B; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c6 { fill: rgba(140, 120, 122, 0.16); animation: kc6 14s ease-in-out infinite; }
+      @keyframes kc7 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c7 { fill: rgba(140, 120, 122, 0.16); animation: kc7 14s ease-in-out infinite; }
+      @keyframes kc8 { 0%, 30% { fill: #C54B4B; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #C54B4B; } }
+.c8 { fill: #C54B4B; animation: kc8 14s ease-in-out infinite; }
+      @keyframes kc9 { 0%, 30% { fill: #701111; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #701111; } }
+.c9 { fill: #701111; animation: kc9 14s ease-in-out infinite; }
+      @keyframes kc10 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: #991B1B; } 67% { fill: #701111; } 76% { fill: #701111; } 86% { fill: #701111; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c10 { fill: rgba(140, 120, 122, 0.16); animation: kc10 14s ease-in-out infinite; }
+      @keyframes kc11 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: #701111; } 67% { fill: #701111; } 76% { fill: #701111; } 86% { fill: #701111; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c11 { fill: rgba(140, 120, 122, 0.16); animation: kc11 14s ease-in-out infinite; }
+      @keyframes kc12 { 0%, 30% { fill: #C54B4B; } 40% { fill: #B91C1C; } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #C54B4B; } }
+.c12 { fill: #C54B4B; animation: kc12 14s ease-in-out infinite; }
+      @keyframes kc13 { 0%, 30% { fill: #C54B4B; } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: #701111; } 67% { fill: #701111; } 76% { fill: #701111; } 86% { fill: #701111; } 100% { fill: #C54B4B; } }
+.c13 { fill: #C54B4B; animation: kc13 14s ease-in-out infinite; }
+      @keyframes kc14 { 0%, 30% { fill: #B91C1C; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c14 { fill: #B91C1C; animation: kc14 14s ease-in-out infinite; }
+      @keyframes kc15 { 0%, 30% { fill: #B91C1C; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: #B91C1C; } 86% { fill: #991B1B; } 100% { fill: #B91C1C; } }
+.c15 { fill: #B91C1C; animation: kc15 14s ease-in-out infinite; }
+      @keyframes kc16 { 0%, 30% { fill: #991B1B; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #991B1B; } }
+.c16 { fill: #991B1B; animation: kc16 14s ease-in-out infinite; }
+      @keyframes kc17 { 0%, 30% { fill: #C54B4B; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #C54B4B; } }
+.c17 { fill: #C54B4B; animation: kc17 14s ease-in-out infinite; }
+      @keyframes kc18 { 0%, 30% { fill: #C54B4B; } 40% { fill: #B91C1C; } 49% { fill: #991B1B; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: #991B1B; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #C54B4B; } }
+.c18 { fill: #C54B4B; animation: kc18 14s ease-in-out infinite; }
+      @keyframes kc19 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: #991B1B; } 67% { fill: #701111; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: #B91C1C; } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c19 { fill: rgba(140, 120, 122, 0.16); animation: kc19 14s ease-in-out infinite; }
+      @keyframes kc20 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: #991B1B; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c20 { fill: rgba(140, 120, 122, 0.16); animation: kc20 14s ease-in-out infinite; }
+      @keyframes kc21 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c21 { fill: rgba(140, 120, 122, 0.16); animation: kc21 14s ease-in-out infinite; }
+      @keyframes kc22 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: #991B1B; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c22 { fill: rgba(140, 120, 122, 0.16); animation: kc22 14s ease-in-out infinite; }
+      @keyframes kc23 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: #B91C1C; } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c23 { fill: rgba(140, 120, 122, 0.16); animation: kc23 14s ease-in-out infinite; }
+      @keyframes kc24 { 0%, 30% { fill: #991B1B; } 40% { fill: #701111; } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #991B1B; } }
+.c24 { fill: #991B1B; animation: kc24 14s ease-in-out infinite; }
+      @keyframes kc25 { 0%, 30% { fill: #991B1B; } 40% { fill: #701111; } 49% { fill: #701111; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #991B1B; } }
+.c25 { fill: #991B1B; animation: kc25 14s ease-in-out infinite; }
+      @keyframes kc26 { 0%, 30% { fill: #701111; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #701111; } }
+.c26 { fill: #701111; animation: kc26 14s ease-in-out infinite; }
+      @keyframes kc27 { 0%, 30% { fill: #701111; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: #991B1B; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #701111; } }
+.c27 { fill: #701111; animation: kc27 14s ease-in-out infinite; }
+      @keyframes kc28 { 0%, 30% { fill: #B91C1C; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: #B91C1C; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c28 { fill: #B91C1C; animation: kc28 14s ease-in-out infinite; }
+      @keyframes kc29 { 0%, 30% { fill: #701111; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: #991B1B; } 67% { fill: #701111; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #701111; } }
+.c29 { fill: #701111; animation: kc29 14s ease-in-out infinite; }
+      @keyframes kc30 { 0%, 30% { fill: rgba(140, 120, 122, 0.16); } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: #B91C1C; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c30 { fill: rgba(140, 120, 122, 0.16); animation: kc30 14s ease-in-out infinite; }
+      @keyframes kc31 { 0%, 30% { fill: #991B1B; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: #B91C1C; } 100% { fill: #991B1B; } }
+.c31 { fill: #991B1B; animation: kc31 14s ease-in-out infinite; }
+      @keyframes kc32 { 0%, 30% { fill: #B91C1C; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: #991B1B; } 67% { fill: #701111; } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c32 { fill: #B91C1C; animation: kc32 14s ease-in-out infinite; }
+      @keyframes kc33 { 0%, 30% { fill: #B91C1C; } 40% { fill: #991B1B; } 49% { fill: rgba(140, 120, 122, 0.16); } 58% { fill: #B91C1C; } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c33 { fill: #B91C1C; animation: kc33 14s ease-in-out infinite; }
+      @keyframes kc34 { 0%, 30% { fill: #991B1B; } 40% { fill: rgba(140, 120, 122, 0.16); } 49% { fill: #B91C1C; } 58% { fill: rgba(140, 120, 122, 0.16); } 67% { fill: rgba(140, 120, 122, 0.16); } 76% { fill: #B91C1C; } 86% { fill: #991B1B; } 100% { fill: #991B1B; } }
+.c34 { fill: #991B1B; animation: kc34 14s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="793" height="181" rx="12" fill="rgba(17, 22, 29, 0.06)" stroke="rgba(142, 157, 170, 0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="793" height="181" rx="12" fill="rgba(18, 13, 14, 0.08)" stroke="rgba(153, 27, 27, 0.35)" stroke-width="1"/>
 
   <text x="28" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
-  <text x="767" y="28" text-anchor="end" class="meta">149 contributions · 2d current · 7d best</text>
+  <text x="767" y="28" text-anchor="end" class="meta">150 contributions · 2d current · 7d best</text>
 
   <g>
         <rect x="28.0" y="54.0" width="11" height="11" rx="2.5" class="c0"><title>2025-12-14: 0 contributions</title></rect>
@@ -459,11 +459,11 @@
 
   <g transform="translate(637, 165)">
     <text x="0" y="8" class="legend">Less</text>
-    <rect x="30" y="0" width="9" height="9" rx="2" fill="rgba(148, 163, 184, 0.15)"/>
-    <rect x="42" y="0" width="9" height="9" rx="2" fill="#B7CEC7"/>
-    <rect x="54" y="0" width="9" height="9" rx="2" fill="#7BA69A"/>
-    <rect x="66" y="0" width="9" height="9" rx="2" fill="#658EAB"/>
-    <rect x="78" y="0" width="9" height="9" rx="2" fill="#4C7399"/>
+    <rect x="30" y="0" width="9" height="9" rx="2" fill="rgba(140, 120, 122, 0.16)"/>
+    <rect x="42" y="0" width="9" height="9" rx="2" fill="#C54B4B"/>
+    <rect x="54" y="0" width="9" height="9" rx="2" fill="#B91C1C"/>
+    <rect x="66" y="0" width="9" height="9" rx="2" fill="#991B1B"/>
+    <rect x="78" y="0" width="9" height="9" rx="2" fill="#701111"/>
     <text x="93" y="8" class="legend">More</text>
   </g>
 </svg>

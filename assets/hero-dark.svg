@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" fill="none">
   <defs>
     <linearGradient id="accentGradDark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7BA69A"/>
-      <stop offset="100%" stop-color="#7EA1C4"/>
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
     </linearGradient>
     <style>
-      .eyebrow { font: 600 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 2.2px; fill: #8E9DAA; }
-      .name { font: 700 36px/1.1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -0.5px; fill: #E6ECF2; }
-      .handle { font: 500 15px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7EA1C4; }
-      .bio { font: 400 15px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #B8C4D0; }
-      .pill-text { font: 500 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #D6DFE8; }
+      .eyebrow { font: 600 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 2.2px; fill: #A19093; }
+      .name { font: 700 36px/1.1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -0.5px; fill: #F3EFEF; }
+      .handle { font: 500 15px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #DC2626; }
+      .bio { font: 400 15px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C8BFC1; }
+      .pill-text { font: 500 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #E5DCDC; }
       @keyframes pulseDot {
         0%, 100% { opacity: 1; r: 4; }
         50% { opacity: 0.45; r: 5.5; }
@@ -34,15 +34,15 @@
     </style>
   </defs>
 
-  <!-- Soft Slate translucent card -->
-  <rect x="1" y="1" width="858" height="218" rx="14" fill="#11161D" fill-opacity="0.72" stroke="#2B3642" stroke-width="1.2"/>
+  <!-- Obsidian Blood-Red translucent card -->
+  <rect x="1" y="1" width="858" height="218" rx="14" fill="#120D0E" fill-opacity="0.78" stroke="#3B1D20" stroke-width="1.2"/>
 
-  <!-- Top sage-to-steel-blue accent bar -->
+  <!-- Top blood-red accent bar -->
   <rect x="32" y="0" width="110" height="3" rx="1.5" fill="url(#accentGradDark)"/>
 
   <!-- Animated Conway Glider Motif (Top Right) -->
   <g transform="translate(704, 34)">
-    <g stroke="#2B3642" stroke-width="0.8" opacity="0.75">
+    <g stroke="#3B1D20" stroke-width="0.8" opacity="0.8">
       <line x1="0" y1="0" x2="120" y2="0"/><line x1="0" y1="24" x2="120" y2="24"/>
       <line x1="0" y1="48" x2="120" y2="48"/><line x1="0" y1="72" x2="120" y2="72"/>
       <line x1="0" y1="96" x2="120" y2="96"/>
@@ -50,17 +50,17 @@
       <line x1="48" y1="0" x2="48" y2="96"/><line x1="72" y1="0" x2="72" y2="96"/>
       <line x1="96" y1="0" x2="96" y2="96"/><line x1="120" y1="0" x2="120" y2="96"/>
     </g>
-    <rect x="27" y="3" width="18" height="18" rx="4" fill="#7BA69A" class="c1"/>
-    <rect x="51" y="27" width="18" height="18" rx="4" fill="#7EA1C4" class="c3"/>
-    <rect x="3" y="51" width="18" height="18" rx="4" fill="#5D877B" class="c2"/>
-    <rect x="27" y="51" width="18" height="18" rx="4" fill="#7BA69A" class="c1"/>
-    <rect x="51" y="51" width="18" height="18" rx="4" fill="#7EA1C4" class="c1"/>
-    <rect x="75" y="27" width="18" height="18" rx="4" fill="#7EA1C4" class="c2"/>
-    <rect x="75" y="75" width="18" height="18" rx="4" fill="#7BA69A" class="c3"/>
+    <rect x="27" y="3" width="18" height="18" rx="4" fill="#B91C1C" class="c1"/>
+    <rect x="51" y="27" width="18" height="18" rx="4" fill="#DC2626" class="c3"/>
+    <rect x="3" y="51" width="18" height="18" rx="4" fill="#7F1D1D" class="c2"/>
+    <rect x="27" y="51" width="18" height="18" rx="4" fill="#B91C1C" class="c1"/>
+    <rect x="51" y="51" width="18" height="18" rx="4" fill="#991B1B" class="c1"/>
+    <rect x="75" y="27" width="18" height="18" rx="4" fill="#DC2626" class="c2"/>
+    <rect x="75" y="75" width="18" height="18" rx="4" fill="#991B1B" class="c3"/>
   </g>
 
   <!-- Eyebrow -->
-  <circle cx="38" cy="40" r="4" fill="#7BA69A" class="dot-live"/>
+  <circle cx="38" cy="40" r="4" fill="#DC2626" class="dot-live"/>
   <text x="52" y="44" class="eyebrow">COIMBATORE, IN · OPEN TO COLLAB</text>
 
   <!-- Name & Handle -->
@@ -72,20 +72,20 @@
 
   <!-- Focus Pills -->
   <g transform="translate(32, 156)">
-    <rect x="0" y="0" width="136" height="30" rx="15" fill="#182029" stroke="#2B3642" stroke-width="1"/>
-    <circle cx="16" cy="15" r="3.5" fill="#7BA69A"/>
+    <rect x="0" y="0" width="136" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <circle cx="16" cy="15" r="3.5" fill="#DC2626"/>
     <text x="28" y="19" class="pill-text">Rust &amp; Systems</text>
 
-    <rect x="148" y="0" width="128" height="30" rx="15" fill="#182029" stroke="#2B3642" stroke-width="1"/>
-    <circle cx="164" cy="15" r="3.5" fill="#7EA1C4"/>
+    <rect x="148" y="0" width="128" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <circle cx="164" cy="15" r="3.5" fill="#B91C1C"/>
     <text x="176" y="19" class="pill-text">Python &amp; ML</text>
 
-    <rect x="288" y="0" width="118" height="30" rx="15" fill="#182029" stroke="#2B3642" stroke-width="1"/>
-    <circle cx="304" cy="15" r="3.5" fill="#648B80"/>
+    <rect x="288" y="0" width="118" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <circle cx="304" cy="15" r="3.5" fill="#991B1B"/>
     <text x="316" y="19" class="pill-text">Simulations</text>
 
-    <rect x="418" y="0" width="116" height="30" rx="15" fill="#182029" stroke="#2B3642" stroke-width="1"/>
-    <circle cx="434" cy="15" r="3.5" fill="#8E9DAA"/>
+    <rect x="418" y="0" width="116" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <circle cx="434" cy="15" r="3.5" fill="#7F1D1D"/>
     <text x="446" y="19" class="pill-text">Full-Stack</text>
   </g>
 </svg>

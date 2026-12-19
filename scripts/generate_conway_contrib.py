@@ -23,13 +23,13 @@ from pathlib import Path
 USERNAME = os.environ.get("GITHUB_USERNAME", "karthik933-pixel")
 OUTPUT_PATH = Path(os.environ.get("OUTPUT_PATH", "assets/conway-contrib.svg"))
 
-# Adaptive Soft Slate + Muted Sage & Steel Blue palette
+# Adaptive Blood Red palette (crimson/oxblood, zero pink)
 LEVEL_COLORS = {
-    0: "rgba(148, 163, 184, 0.15)",
-    1: "#B7CEC7",
-    2: "#7BA69A",
-    3: "#658EAB",
-    4: "#4C7399",
+    0: "rgba(140, 120, 122, 0.16)",
+    1: "#C54B4B",
+    2: "#B91C1C",
+    3: "#991B1B",
+    4: "#701111",
 }
 
 LEVEL_MAP = {
@@ -273,14 +273,14 @@ def render_svg(
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none">
   <defs>
     <style>
-      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #7BA69A; }}
-      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8E9DAA; }}
-      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #64748B; }}
+      .title {{ font: 600 12px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.4px; fill: #DC2626; }}
+      .meta {{ font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #A19093; }}
+      .legend {{ font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7F6D70; }}
       {chr(10).join("      " + r for r in css_rules)}
     </style>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="rgba(17, 22, 29, 0.06)" stroke="rgba(142, 157, 170, 0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="rgba(18, 13, 14, 0.08)" stroke="rgba(153, 27, 27, 0.35)" stroke-width="1"/>
 
   <text x="{pad_x}" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
   <text x="{width - pad_x}" y="28" text-anchor="end" class="meta">{total:,} contributions · {curr_streak}d current · {longest_streak}d best</text>
