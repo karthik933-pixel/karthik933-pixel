@@ -27,14 +27,20 @@ jobs:
           OUTPUT_PATH: assets/conway-contrib.svg
         run: python scripts/generate_conway_contrib.py
 
-      - name: Commit and push updated SVG
+      - name: Generate LeetCode Stats SVG
+        env:
+          LEETCODE_USERNAME: hIbxv7k6oG
+          OUTPUT_DIR: assets
+        run: python scripts/generate_leetcode_card.py
+
+      - name: Commit and push updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/conway-contrib.svg
+          git add assets/conway-contrib.svg assets/leetcode-dark.svg assets/leetcode-light.svg
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update Conway contribution grid"
+            git commit -m "chore: update Conway contribution grid and LeetCode stats"
             git push
           fi

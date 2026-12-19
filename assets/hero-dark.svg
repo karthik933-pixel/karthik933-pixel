@@ -34,15 +34,15 @@
     </style>
   </defs>
 
-  <!-- Obsidian Blood-Red translucent card -->
-  <rect x="1" y="1" width="858" height="218" rx="14" fill="#120D0E" fill-opacity="0.78" stroke="#3B1D20" stroke-width="1.2"/>
+  <!-- Solid opaque matte black card (no GitHub dark-blue bleed) -->
+  <rect x="1" y="1" width="858" height="218" rx="14" fill="#0A0708" stroke="#991B1B" stroke-width="1.5"/>
 
   <!-- Top blood-red accent bar -->
   <rect x="32" y="0" width="110" height="3" rx="1.5" fill="url(#accentGradDark)"/>
 
   <!-- Animated Conway Glider Motif (Top Right) -->
   <g transform="translate(704, 34)">
-    <g stroke="#3B1D20" stroke-width="0.8" opacity="0.8">
+    <g stroke="#3B1D20" stroke-width="0.8" opacity="0.9">
       <line x1="0" y1="0" x2="120" y2="0"/><line x1="0" y1="24" x2="120" y2="24"/>
       <line x1="0" y1="48" x2="120" y2="48"/><line x1="0" y1="72" x2="120" y2="72"/>
       <line x1="0" y1="96" x2="120" y2="96"/>
@@ -72,19 +72,19 @@
 
   <!-- Focus Pills -->
   <g transform="translate(32, 156)">
-    <rect x="0" y="0" width="136" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <rect x="0" y="0" width="136" height="30" rx="15" fill="#140C0D" stroke="#7F1D1D" stroke-width="1.2"/>
     <circle cx="16" cy="15" r="3.5" fill="#DC2626"/>
     <text x="28" y="19" class="pill-text">Rust &amp; Systems</text>
 
-    <rect x="148" y="0" width="128" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <rect x="148" y="0" width="128" height="30" rx="15" fill="#140C0D" stroke="#7F1D1D" stroke-width="1.2"/>
     <circle cx="164" cy="15" r="3.5" fill="#B91C1C"/>
     <text x="176" y="19" class="pill-text">Python &amp; ML</text>
 
-    <rect x="288" y="0" width="118" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <rect x="288" y="0" width="118" height="30" rx="15" fill="#140C0D" stroke="#7F1D1D" stroke-width="1.2"/>
     <circle cx="304" cy="15" r="3.5" fill="#991B1B"/>
     <text x="316" y="19" class="pill-text">Simulations</text>
 
-    <rect x="418" y="0" width="116" height="30" rx="15" fill="#1B1315" stroke="#3B1D20" stroke-width="1"/>
+    <rect x="418" y="0" width="116" height="30" rx="15" fill="#140C0D" stroke="#7F1D1D" stroke-width="1.2"/>
     <circle cx="434" cy="15" r="3.5" fill="#7F1D1D"/>
     <text x="446" y="19" class="pill-text">Full-Stack</text>
   </g>

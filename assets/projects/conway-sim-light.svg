@@ -4,7 +4,7 @@
       .title { font: 700 17px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1C1415; }
       .desc { font: 400 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4B3E40; }
       .tag { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #2E2224; }
-      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #6E5D60; }
+      .arrow { font: 500 15px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #991B1B; }
       
       @keyframes lifeA { 0%, 45% { opacity: 0.95; } 55%, 95% { opacity: 0.18; } 100% { opacity: 0.95; } }
       @keyframes lifeB { 0%, 45% { opacity: 0.18; } 55%, 95% { opacity: 0.95; } 100% { opacity: 0.18; } }
@@ -15,11 +15,11 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="416" height="150" rx="12" fill="#FAF7F7" fill-opacity="0.88" stroke="#DFD3D4" stroke-width="1.1"/>
+  <rect x="1" y="1" width="416" height="150" rx="12" fill="#FAF7F7" fill-opacity="1" stroke="#991B1B" stroke-width="1.5"/>
   <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="#991B1B" opacity="0.85"/>
 
   <g transform="translate(22, 20)">
-    <rect x="0" y="0" width="38" height="38" rx="9" fill="#F2EAEA" stroke="#DFD3D4" stroke-width="1"/><rect x="9" y="8" width="6" height="6" rx="1.5" fill="#B91C1C" class="gb"/><rect x="16" y="8" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/><rect x="23" y="8" width="6" height="6" rx="1.5" fill="#B91C1C" class="gb"/><rect x="9" y="15" width="6" height="6" rx="1.5" fill="#7F6D70" class="gb"/><rect x="16" y="15" width="6" height="6" rx="1.5" fill="#991B1B" class="gc"/><rect x="23" y="15" width="6" height="6" rx="1.5" fill="#B91C1C" class="ga"/><rect x="9" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/><rect x="16" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="gc"/><rect x="23" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/>
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><rect x="9" y="8" width="6" height="6" rx="1.5" fill="#DC2626" class="gb"/><rect x="16" y="8" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/><rect x="23" y="8" width="6" height="6" rx="1.5" fill="#DC2626" class="gb"/><rect x="9" y="15" width="6" height="6" rx="1.5" fill="#6E5D60" class="gb"/><rect x="16" y="15" width="6" height="6" rx="1.5" fill="#991B1B" class="gc"/><rect x="23" y="15" width="6" height="6" rx="1.5" fill="#DC2626" class="ga"/><rect x="9" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/><rect x="16" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="gc"/><rect x="23" y="22" width="6" height="6" rx="1.5" fill="#991B1B" class="ga"/>
   </g>
 
   <text x="72" y="44" class="title">conway_sim</text>
@@ -28,5 +28,5 @@
   <text x="22" y="76" class="desc">Visual, interactive implementation</text>
   <text x="22" y="94" class="desc">of Conway&#x27;s Game of Life.</text>
 
-  <rect x="22" y="109" width="74" height="24" rx="12" fill="#F2EAEA" stroke="#DFD3D4" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#991B1B"/><text x="43" y="125" class="tag">Python</text><rect x="104" y="109" width="74" height="24" rx="12" fill="#F2EAEA" stroke="#DFD3D4" stroke-width="1"/><circle cx="116" cy="121" r="3" fill="#B91C1C"/><text x="125" y="125" class="tag">Pygame</text>
+  <rect x="22" y="109" width="74" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><circle cx="34" cy="121" r="3" fill="#991B1B"/><text x="43" y="125" class="tag">Python</text><rect x="104" y="109" width="74" height="24" rx="12" fill="#F2EAEA" stroke="#C5A3A6" stroke-width="1"/><circle cx="116" cy="121" r="3" fill="#DC2626"/><text x="125" y="125" class="tag">Pygame</text>
 </svg>

@@ -76,10 +76,10 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="793" height="181" rx="12" fill="rgba(18, 13, 14, 0.08)" stroke="rgba(153, 27, 27, 0.35)" stroke-width="1"/>
+  <rect x="1" y="1" width="793" height="181" rx="12" fill="#0A0708" stroke="#7F1D1D" stroke-width="1.5"/>
 
   <text x="28" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
-  <text x="767" y="28" text-anchor="end" class="meta">150 contributions · 2d current · 7d best</text>
+  <text x="767" y="28" text-anchor="end" class="meta">151 contributions · 2d current · 7d best</text>
 
   <g>
         <rect x="28.0" y="54.0" width="11" height="11" rx="2.5" class="c0"><title>2025-12-14: 0 contributions</title></rect>

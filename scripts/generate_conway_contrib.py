@@ -280,7 +280,7 @@ def render_svg(
     </style>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="rgba(18, 13, 14, 0.08)" stroke="rgba(153, 27, 27, 0.35)" stroke-width="1"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="#0A0708" stroke="#7F1D1D" stroke-width="1.5"/>
 
   <text x="{pad_x}" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
   <text x="{width - pad_x}" y="28" text-anchor="end" class="meta">{total:,} contributions · {curr_streak}d current · {longest_streak}d best</text>

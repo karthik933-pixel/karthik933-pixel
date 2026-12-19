@@ -10,32 +10,32 @@ OUT_DIR = Path("assets/projects")
 
 THEMES = {
     "dark": {
-        "bg": "#120D0E",
-        "bg_op": "0.78",
-        "border": "#3B1D20",
-        "title": "#F3EFEF",
-        "desc": "#B8B0B2",
-        "pill_bg": "#1B1315",
-        "pill_border": "#3B1D20",
-        "pill_text": "#E5DCDC",
+        "bg": "#0A0708",
+        "bg_op": "1",
+        "border": "#7F1D1D",
+        "title": "#F5F0F0",
+        "desc": "#C4BABA",
+        "pill_bg": "#140C0D",
+        "pill_border": "#7F1D1D",
+        "pill_text": "#ECE5E5",
         "accent": "#DC2626",
-        "accent2": "#991B1B",
-        "muted": "#7F6D70",
-        "arrow": "#A19093",
+        "accent2": "#B91C1C",
+        "muted": "#8A7376",
+        "arrow": "#DC2626",
     },
     "light": {
         "bg": "#FAF7F7",
-        "bg_op": "0.88",
-        "border": "#DFD3D4",
+        "bg_op": "1",
+        "border": "#991B1B",
         "title": "#1C1415",
         "desc": "#4B3E40",
         "pill_bg": "#F2EAEA",
-        "pill_border": "#DFD3D4",
+        "pill_border": "#C5A3A6",
         "pill_text": "#2E2224",
         "accent": "#991B1B",
-        "accent2": "#B91C1C",
-        "muted": "#7F6D70",
-        "arrow": "#6E5D60",
+        "accent2": "#DC2626",
+        "muted": "#6E5D60",
+        "arrow": "#991B1B",
     },
 }
 
@@ -236,7 +236,7 @@ def render_card(proj: dict, mode: str) -> str:
     </style>
   </defs>
 
-  <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="12" fill="{t["bg"]}" fill-opacity="{t["bg_op"]}" stroke="{t["border"]}" stroke-width="1.1"/>
+  <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="12" fill="{t["bg"]}" fill-opacity="{t["bg_op"]}" stroke="{t["border"]}" stroke-width="1.5"/>
   <rect x="22" y="0" width="48" height="2.5" rx="1.25" fill="{t["accent"]}" opacity="0.85"/>
 
   <g transform="translate(22, 20)">

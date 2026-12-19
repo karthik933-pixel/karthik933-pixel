@@ -34,8 +34,8 @@
     </style>
   </defs>
 
-  <!-- Warm-ash translucent card -->
-  <rect x="1" y="1" width="858" height="218" rx="14" fill="#FAF7F7" fill-opacity="0.88" stroke="#DFD3D4" stroke-width="1.2"/>
+  <!-- Solid crisp light card -->
+  <rect x="1" y="1" width="858" height="218" rx="14" fill="#FAF7F7" stroke="#991B1B" stroke-width="1.5"/>
 
   <!-- Top blood-red accent bar -->
   <rect x="32" y="0" width="110" height="3" rx="1.5" fill="url(#accentGradLight)"/>
