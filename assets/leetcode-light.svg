@@ -56,15 +56,15 @@
     </g>
 
     <text x="24" y="32" class="title">LEETCODE · hIbxv7k6oG</text>
-    <text x="496" y="32" text-anchor="end" class="meta">Rank #541,757</text>
+    <text x="496" y="32" text-anchor="end" class="meta">Rank #532,228</text>
 
     <circle cx="96" cy="114" r="50" stroke="#E5D6D7" stroke-width="9" fill="none"/>
     <circle cx="96" cy="114" r="50" stroke="#DC2626" stroke-width="9" stroke-linecap="round" fill="none" class="ring-arc"/>
     <text x="96" y="118" text-anchor="middle" class="big">300</text>
     <text x="96" y="136" text-anchor="middle" class="small">SOLVED</text>
 
-    <text x="194" y="76" class="label">EASY</text><text x="488" y="76" text-anchor="end" class="count">193 / 981</text><rect x="194" y="83" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="83" width="57.8" height="8.5" rx="4.25" fill="#DC2626" class="b1"/>
-    <text x="194" y="116" class="label">MEDIUM</text><text x="488" y="116" text-anchor="end" class="count">99 / 2164</text><rect x="194" y="123" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="123" width="13.5" height="8.5" rx="4.25" fill="#B91C1C" class="b2"/>
-    <text x="194" y="156" class="label">HARD</text><text x="488" y="156" text-anchor="end" class="count">8 / 1002</text><rect x="194" y="163" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="163" width="8.0" height="8.5" rx="4.25" fill="#7F1D1D" class="b3"/>
+    <text x="194" y="76" class="label">EASY</text><text x="488" y="76" text-anchor="end" class="count">193 / 982</text><rect x="194" y="83" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="83" width="57.8" height="8.5" rx="4.25" fill="#DC2626" class="b1"/>
+    <text x="194" y="116" class="label">MEDIUM</text><text x="488" y="116" text-anchor="end" class="count">99 / 2166</text><rect x="194" y="123" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="123" width="13.4" height="8.5" rx="4.25" fill="#B91C1C" class="b2"/>
+    <text x="194" y="156" class="label">HARD</text><text x="488" y="156" text-anchor="end" class="count">8 / 1003</text><rect x="194" y="163" width="294" height="8.5" rx="4.25" fill="#E5D6D7"/><rect x="194" y="163" width="8.0" height="8.5" rx="4.25" fill="#7F1D1D" class="b3"/>
   </g>
 </svg>
