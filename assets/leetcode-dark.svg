@@ -56,14 +56,14 @@
     </g>
 
     <text x="24" y="32" class="title">LEETCODE · hIbxv7k6oG</text>
-    <text x="496" y="32" text-anchor="end" class="meta">Rank #532,228</text>
+    <text x="496" y="32" text-anchor="end" class="meta">Rank #526,765</text>
 
     <circle cx="96" cy="114" r="50" stroke="#261416" stroke-width="9" fill="none"/>
     <circle cx="96" cy="114" r="50" stroke="#EF4444" stroke-width="9" stroke-linecap="round" fill="none" class="ring-arc"/>
-    <text x="96" y="118" text-anchor="middle" class="big">302</text>
+    <text x="96" y="118" text-anchor="middle" class="big">303</text>
     <text x="96" y="136" text-anchor="middle" class="small">SOLVED</text>
 
-    <text x="194" y="76" class="label">EASY</text><text x="488" y="76" text-anchor="end" class="count">194 / 982</text><rect x="194" y="83" width="294" height="8.5" rx="4.25" fill="#261416"/><rect x="194" y="83" width="58.1" height="8.5" rx="4.25" fill="#EF4444" class="b1"/>
+    <text x="194" y="76" class="label">EASY</text><text x="488" y="76" text-anchor="end" class="count">195 / 982</text><rect x="194" y="83" width="294" height="8.5" rx="4.25" fill="#261416"/><rect x="194" y="83" width="58.4" height="8.5" rx="4.25" fill="#EF4444" class="b1"/>
     <text x="194" y="116" class="label">MEDIUM</text><text x="488" y="116" text-anchor="end" class="count">100 / 2166</text><rect x="194" y="123" width="294" height="8.5" rx="4.25" fill="#261416"/><rect x="194" y="123" width="13.6" height="8.5" rx="4.25" fill="#DC2626" class="b2"/>
     <text x="194" y="156" class="label">HARD</text><text x="488" y="156" text-anchor="end" class="count">8 / 1003</text><rect x="194" y="163" width="294" height="8.5" rx="4.25" fill="#261416"/><rect x="194" y="163" width="8.0" height="8.5" rx="4.25" fill="#991B1B" class="b3"/>
   </g>
