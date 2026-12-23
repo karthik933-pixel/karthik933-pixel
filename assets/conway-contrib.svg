@@ -78,6 +78,8 @@
 .c25 { fill: #7F1D1D; animation: kc25 12s ease-in-out infinite; }
       @keyframes kc26 { 0%, 18% { fill: #EF4444; } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #EF4444; } }
 .c26 { fill: #EF4444; animation: kc26 12s ease-in-out infinite; }
+      @keyframes kc27 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c27 { fill: #B91C1C; animation: kc27 12s ease-in-out infinite; }
     </style>
   </defs>
 
@@ -89,7 +91,7 @@
   </g>
 
   <text x="28" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
-  <text x="767" y="28" text-anchor="end" class="meta">178 contributions · 1d current · 7d best</text>
+  <text x="767" y="28" text-anchor="end" class="meta">181 contributions · 1d current · 7d best</text>
 
   <g>
         <rect x="28.0" y="54.0" width="11" height="11" rx="2.5" class="c0"><title>2025-12-21: 0 contributions</title></rect>
@@ -459,7 +461,7 @@
     <rect x="756.0" y="54.0" width="11" height="11" rx="2.5" class="c5"><title>2026-12-20: 5 contributions</title></rect>
     <rect x="756.0" y="68.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-21: 0 contributions</title></rect>
     <rect x="756.0" y="82.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-22: 0 contributions</title></rect>
-    <rect x="756.0" y="96.0" width="11" height="11" rx="2.5" class="c5"><title>2026-12-23: 4 contributions</title></rect>
+    <rect x="756.0" y="96.0" width="11" height="11" rx="2.5" class="c27"><title>2026-12-23: 7 contributions</title></rect>
     <rect x="756.0" y="110.0" width="11" height="11" rx="2.5" class="c7"><title>: 0 contributions</title></rect>
     <rect x="756.0" y="124.0" width="11" height="11" rx="2.5" class="c0"><title>: 0 contributions</title></rect>
     <rect x="756.0" y="138.0" width="11" height="11" rx="2.5" class="c0"><title>: 0 contributions</title></rect>
