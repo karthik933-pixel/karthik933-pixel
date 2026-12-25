@@ -26,7 +26,7 @@
       .meta { font: 500 11px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #B39EA1; }
       .legend { font: 400 10px/1 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8A7376; }
             .c0 { fill: rgba(140, 120, 122, 0.16); }
-      @keyframes kc1 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: #B91C1C; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: #B91C1C; } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+      @keyframes kc1 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: #B91C1C; } 39% { fill: #DC2626; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
 .c1 { fill: rgba(140, 120, 122, 0.16); animation: kc1 12s ease-in-out infinite; }
       @keyframes kc2 { 0%, 18% { fill: #7F1D1D; } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #7F1D1D; } }
 .c2 { fill: #7F1D1D; animation: kc2 12s ease-in-out infinite; }
@@ -54,28 +54,22 @@
 .c13 { fill: rgba(140, 120, 122, 0.16); animation: kc13 12s ease-in-out infinite; }
       @keyframes kc14 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: #B91C1C; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
 .c14 { fill: rgba(140, 120, 122, 0.16); animation: kc14 12s ease-in-out infinite; }
-      @keyframes kc15 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: #B91C1C; } 39% { fill: #DC2626; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+      @keyframes kc15 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: #B91C1C; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: #B91C1C; } 74% { fill: #DC2626; } 86% { fill: #EF4444; } 100% { fill: rgba(140, 120, 122, 0.16); } }
 .c15 { fill: rgba(140, 120, 122, 0.16); animation: kc15 12s ease-in-out infinite; }
-      @keyframes kc16 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: #B91C1C; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+      @keyframes kc16 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: #B91C1C; } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: #B91C1C; } 100% { fill: rgba(140, 120, 122, 0.16); } }
 .c16 { fill: rgba(140, 120, 122, 0.16); animation: kc16 12s ease-in-out infinite; }
-      @keyframes kc17 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
-.c17 { fill: #B91C1C; animation: kc17 12s ease-in-out infinite; }
-      @keyframes kc18 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: #B91C1C; } 50% { fill: #DC2626; } 62% { fill: #EF4444; } 74% { fill: #EF4444; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
-.c18 { fill: rgba(140, 120, 122, 0.16); animation: kc18 12s ease-in-out infinite; }
-      @keyframes kc19 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: #EF4444; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: #B91C1C; } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
-.c19 { fill: #B91C1C; animation: kc19 12s ease-in-out infinite; }
-      @keyframes kc20 { 0%, 18% { fill: #B91C1C; } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: #B91C1C; } 62% { fill: #DC2626; } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+      @keyframes kc17 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: #B91C1C; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c17 { fill: rgba(140, 120, 122, 0.16); animation: kc17 12s ease-in-out infinite; }
+      @keyframes kc18 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
+.c18 { fill: #B91C1C; animation: kc18 12s ease-in-out infinite; }
+      @keyframes kc19 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: #B91C1C; } 50% { fill: #DC2626; } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
+.c19 { fill: rgba(140, 120, 122, 0.16); animation: kc19 12s ease-in-out infinite; }
+      @keyframes kc20 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: #EF4444; } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
 .c20 { fill: #B91C1C; animation: kc20 12s ease-in-out infinite; }
-      @keyframes kc21 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: #B91C1C; } 62% { fill: #DC2626; } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
-.c21 { fill: rgba(140, 120, 122, 0.16); animation: kc21 12s ease-in-out infinite; }
-      @keyframes kc22 { 0%, 18% { fill: #EF4444; } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: #B91C1C; } 74% { fill: #DC2626; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #EF4444; } }
-.c22 { fill: #EF4444; animation: kc22 12s ease-in-out infinite; }
-      @keyframes kc23 { 0%, 18% { fill: #B91C1C; } 28% { fill: #DC2626; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: #B91C1C; } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #B91C1C; } }
-.c23 { fill: #B91C1C; animation: kc23 12s ease-in-out infinite; }
-      @keyframes kc24 { 0%, 18% { fill: #7F1D1D; } 28% { fill: #B91C1C; } 39% { fill: #DC2626; } 50% { fill: #EF4444; } 62% { fill: #EF4444; } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #7F1D1D; } }
-.c24 { fill: #7F1D1D; animation: kc24 12s ease-in-out infinite; }
-      @keyframes kc25 { 0%, 18% { fill: rgba(140, 120, 122, 0.16); } 28% { fill: #B91C1C; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: #B91C1C; } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: #B91C1C; } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: rgba(140, 120, 122, 0.16); } }
-.c25 { fill: rgba(140, 120, 122, 0.16); animation: kc25 12s ease-in-out infinite; }
+      @keyframes kc21 { 0%, 18% { fill: #EF4444; } 28% { fill: rgba(140, 120, 122, 0.16); } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #EF4444; } }
+.c21 { fill: #EF4444; animation: kc21 12s ease-in-out infinite; }
+      @keyframes kc22 { 0%, 18% { fill: #DC2626; } 28% { fill: #EF4444; } 39% { fill: rgba(140, 120, 122, 0.16); } 50% { fill: rgba(140, 120, 122, 0.16); } 62% { fill: rgba(140, 120, 122, 0.16); } 74% { fill: rgba(140, 120, 122, 0.16); } 86% { fill: rgba(140, 120, 122, 0.16); } 100% { fill: #DC2626; } }
+.c22 { fill: #DC2626; animation: kc22 12s ease-in-out infinite; }
     </style>
   </defs>
 
@@ -87,7 +81,7 @@
   </g>
 
   <text x="28" y="28" class="title">CONWAY'S CONTRIBUTION GRID</text>
-  <text x="767" y="28" text-anchor="end" class="meta">185 contributions · 2d current · 7d best</text>
+  <text x="767" y="28" text-anchor="end" class="meta">204 contributions · 3d current · 7d best</text>
 
   <g>
         <rect x="28.0" y="54.0" width="11" height="11" rx="2.5" class="c0"><title>2025-12-21: 0 contributions</title></rect>
@@ -432,34 +426,34 @@
     <rect x="700.0" y="96.0" width="11" height="11" rx="2.5" class="c0"><title>2026-11-25: 0 contributions</title></rect>
     <rect x="700.0" y="110.0" width="11" height="11" rx="2.5" class="c0"><title>2026-11-26: 0 contributions</title></rect>
     <rect x="700.0" y="124.0" width="11" height="11" rx="2.5" class="c14"><title>2026-11-27: 0 contributions</title></rect>
-    <rect x="700.0" y="138.0" width="11" height="11" rx="2.5" class="c15"><title>2026-11-28: 0 contributions</title></rect>
-    <rect x="714.0" y="54.0" width="11" height="11" rx="2.5" class="c1"><title>2026-11-29: 0 contributions</title></rect>
-    <rect x="714.0" y="68.0" width="11" height="11" rx="2.5" class="c10"><title>2026-11-30: 0 contributions</title></rect>
-    <rect x="714.0" y="82.0" width="11" height="11" rx="2.5" class="c16"><title>2026-12-01: 0 contributions</title></rect>
+    <rect x="700.0" y="138.0" width="11" height="11" rx="2.5" class="c1"><title>2026-11-28: 0 contributions</title></rect>
+    <rect x="714.0" y="54.0" width="11" height="11" rx="2.5" class="c15"><title>2026-11-29: 0 contributions</title></rect>
+    <rect x="714.0" y="68.0" width="11" height="11" rx="2.5" class="c16"><title>2026-11-30: 0 contributions</title></rect>
+    <rect x="714.0" y="82.0" width="11" height="11" rx="2.5" class="c17"><title>2026-12-01: 0 contributions</title></rect>
     <rect x="714.0" y="96.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-02: 0 contributions</title></rect>
-    <rect x="714.0" y="110.0" width="11" height="11" rx="2.5" class="c17"><title>2026-12-03: 7 contributions</title></rect>
-    <rect x="714.0" y="124.0" width="11" height="11" rx="2.5" class="c18"><title>2026-12-04: 0 contributions</title></rect>
-    <rect x="714.0" y="138.0" width="11" height="11" rx="2.5" class="c19"><title>2026-12-05: 9 contributions</title></rect>
+    <rect x="714.0" y="110.0" width="11" height="11" rx="2.5" class="c18"><title>2026-12-03: 7 contributions</title></rect>
+    <rect x="714.0" y="124.0" width="11" height="11" rx="2.5" class="c19"><title>2026-12-04: 0 contributions</title></rect>
+    <rect x="714.0" y="138.0" width="11" height="11" rx="2.5" class="c20"><title>2026-12-05: 9 contributions</title></rect>
     <rect x="728.0" y="54.0" width="11" height="11" rx="2.5" class="c3"><title>2026-12-06: 11 contributions</title></rect>
     <rect x="728.0" y="68.0" width="11" height="11" rx="2.5" class="c3"><title>2026-12-07: 12 contributions</title></rect>
     <rect x="728.0" y="82.0" width="11" height="11" rx="2.5" class="c3"><title>2026-12-08: 13 contributions</title></rect>
     <rect x="728.0" y="96.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-09: 4 contributions</title></rect>
     <rect x="728.0" y="110.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-10: 6 contributions</title></rect>
-    <rect x="728.0" y="124.0" width="11" height="11" rx="2.5" class="c20"><title>2026-12-11: 10 contributions</title></rect>
-    <rect x="728.0" y="138.0" width="11" height="11" rx="2.5" class="c21"><title>2026-12-12: 0 contributions</title></rect>
+    <rect x="728.0" y="124.0" width="11" height="11" rx="2.5" class="c3"><title>2026-12-11: 10 contributions</title></rect>
+    <rect x="728.0" y="138.0" width="11" height="11" rx="2.5" class="c10"><title>2026-12-12: 0 contributions</title></rect>
     <rect x="742.0" y="54.0" width="11" height="11" rx="2.5" class="c3"><title>2026-12-13: 8 contributions</title></rect>
     <rect x="742.0" y="68.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-14: 4 contributions</title></rect>
     <rect x="742.0" y="82.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-15: 4 contributions</title></rect>
     <rect x="742.0" y="96.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-16: 5 contributions</title></rect>
-    <rect x="742.0" y="110.0" width="11" height="11" rx="2.5" class="c14"><title>2026-12-17: 0 contributions</title></rect>
+    <rect x="742.0" y="110.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-17: 0 contributions</title></rect>
     <rect x="742.0" y="124.0" width="11" height="11" rx="2.5" class="c2"><title>2026-12-18: 4 contributions</title></rect>
-    <rect x="742.0" y="138.0" width="11" height="11" rx="2.5" class="c22"><title>2026-12-19: 26 contributions</title></rect>
+    <rect x="742.0" y="138.0" width="11" height="11" rx="2.5" class="c21"><title>2026-12-19: 26 contributions</title></rect>
     <rect x="756.0" y="54.0" width="11" height="11" rx="2.5" class="c6"><title>2026-12-20: 5 contributions</title></rect>
     <rect x="756.0" y="68.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-21: 0 contributions</title></rect>
     <rect x="756.0" y="82.0" width="11" height="11" rx="2.5" class="c0"><title>2026-12-22: 0 contributions</title></rect>
-    <rect x="756.0" y="96.0" width="11" height="11" rx="2.5" class="c23"><title>2026-12-23: 7 contributions</title></rect>
-    <rect x="756.0" y="110.0" width="11" height="11" rx="2.5" class="c24"><title>2026-12-24: 4 contributions</title></rect>
-    <rect x="756.0" y="124.0" width="11" height="11" rx="2.5" class="c25"><title>2026-12-25: 0 contributions</title></rect>
+    <rect x="756.0" y="96.0" width="11" height="11" rx="2.5" class="c18"><title>2026-12-23: 7 contributions</title></rect>
+    <rect x="756.0" y="110.0" width="11" height="11" rx="2.5" class="c11"><title>2026-12-24: 4 contributions</title></rect>
+    <rect x="756.0" y="124.0" width="11" height="11" rx="2.5" class="c22"><title>2026-12-25: 19 contributions</title></rect>
     <rect x="756.0" y="138.0" width="11" height="11" rx="2.5" class="c0"><title>: 0 contributions</title></rect>
   </g>
 
